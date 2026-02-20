@@ -1,0 +1,10 @@
+flask
+flask-cors
+python-dotenv
+paho-mqtt
+transformers
+torch
+sentencepiece
+huggingface-hub
+requests
+python-dateutil
